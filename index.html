@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Sifat | Shopify developer for stores that convert</title>
-<meta name="description" content="Shopify store design and build with clear fixed pricing. Dropshipping packages include basic SEO and product graphics. Get a free AI UI design for your homepage first.">
+<title>Sifat | Shopify, WordPress, Wix & GHL Automation</title>
+<meta name="description" content="Shopify, WordPress and Wix stores plus GHL automation that recover carts and follow up leads. Clear fixed pricing from $79. Get a free AI UI design for your homepage first.">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--ss:8s;--g1:#95bf47;--g2:#5e8e3e;--g3:#008060;--ink:#0b2a22;--mut:#55665f;--line:#e4eee6;--tint:#f2f8ec;--grad:linear-gradient(135deg,#95bf47 0%,#5e8e3e 55%,#008060 100%)}
@@ -92,6 +92,31 @@ footer{text-align:center;padding:36px 18px 100px;font-size:13px;color:var(--mut)
 nav{position:absolute;left:0;right:0;top:calc(100% + 8px);flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:24px;padding:10px;box-shadow:0 30px 50px -20px rgba(0,76,63,.4);opacity:0;visibility:hidden;transform:translateY(-8px);transition:.25s}header.open nav{opacity:1;visibility:visible;transform:none}nav a{padding:14px 18px;font-size:15px}}
 @media(max-width:560px){.pg{grid-template-columns:1fr}.pcu{padding:20px}.pcu .btn{width:100%;justify-content:space-between}section{padding:50px 0}.pr{grid-template-columns:1fr}.pane{padding:22px}form{grid-template-columns:1fr}.cta .btn{width:100%;justify-content:space-between}.tabs{border-radius:24px;width:100%}.tab{padding:10px 14px;font-size:13px;flex:1}.cl,.cr{padding:26px 18px}.chip{display:none}}
 @media(prefers-reduced-motion:reduce){*:not(.shot){animation:none!important;transition:none!important}}
+
+/* Dec 2026 refresh: dark premium + Shopify green, matches Instagram posts */
+:root{--ink:#eef7f0;--mut:#a9bdb2;--line:rgba(149,191,71,.18);--tint:rgba(149,191,71,.1)}
+body{background:#07130f}
+.glow{background:radial-gradient(620px 420px at 8% 0,rgba(149,191,71,.2),transparent 70%),radial-gradient(620px 460px at 95% 30%,rgba(0,128,96,.18),transparent 70%)}
+.hb{background:rgba(10,28,21,.86);border-color:rgba(149,191,71,.22);box-shadow:0 12px 36px -14px rgba(0,0,0,.7)}
+nav a:hover{background:var(--tint);color:var(--g1)}
+.mb{background:#0d2118;color:var(--ink)}
+.btn.o{background:#0d2118;color:var(--ink)}
+.pill{border-color:rgba(149,191,71,.35);color:var(--g1)}
+.frame{background:#0d2118}.bar{background:#0a1c14}.bar span{background:#07130f;color:var(--mut)}
+.chip{background:#0d2118;color:var(--ink)}
+.glass{background:linear-gradient(135deg,rgba(255,255,255,.06),rgba(149,191,71,.05));border-color:rgba(149,191,71,.18);box-shadow:0 16px 34px -16px rgba(0,0,0,.65)}
+.st span{color:var(--mut)!important}
+.si{background:#0d2118}.si b{color:var(--g1)}
+.tabs{background:rgba(149,191,71,.08)}
+.tag{background:rgba(149,191,71,.16);color:var(--g1)}
+.flt button{background:#0d2118;color:var(--ink)}
+.tg span{background:rgba(149,191,71,.12);color:var(--g1)}.tg a{color:var(--g1)}
+.step .n{color:rgba(149,191,71,.25)}
+.cr{background:#0a1c14}
+input,textarea{background:#07130f;color:var(--ink)}input:focus,textarea:focus{background:#0d2118}
+.av>*{background:#0d2118;color:var(--g1)}
+@media(max-width:900px){nav{background:#0d2118}}
+img,video{max-width:100%}h1,h2,h3,p,li{overflow-wrap:break-word}
 </style></head><body><div class="glow"></div><div id="demo"></div>
 <header id="hd"><div class="hb"><a class="logo" href="#top" id="logo"></a><nav id="nav"><a href="#skills">Skills</a><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#work">Work</a><a href="#education">Education</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
 <div class="hr"><a class="btn" href="#contact" id="hcta"></a><button class="mb" id="mb" aria-label="Menu" aria-expanded="false"><i data-lucide="menu"></i></button></div></div></header>
@@ -109,20 +134,21 @@ nav{position:absolute;left:0;right:0;top:calc(100% + 8px);flex-direction:column;
 const SITE = {
   demoMode: false,            // true = "demo content" bar. Real kaj dile false koro
   name: "Sifat",
-  role: "Shopify Developer & CRO Specialist",
+  role: "Shopify, WordPress, Wix & GHL Automation Specialist",
   photo: "https://cdn.shopify.com/s/files/1/0943/1826/4640/files/69eef2e2-9bd6-440e-a7f0-25fc4b4074f1-photoaidcom-cropped.png?v=17947418412",                 // tomar round photo. Khali thakle initials dekhabe
   email: "sifatdev404@gmail.com",
   whatsapp: "8801908768813",              // 8801XXXXXXXXX (country code shoho). Dile WhatsApp button ashbe
   linkedin: "https://www.linkedin.com/in/digitalexpert27/",
+  instagram: "https://www.instagram.com/sifatsgram/",
   availability: "Available for new projects",
 
   hero: {
-    pill: "Shopify developer",
-    headline: "Shopify stores that {convert,} with product visuals that sell.",
-    sub: "I’m Sifat. I build fast Shopify stores at clear, affordable prices. Dropshipping packages come with basic SEO and product graphics. Send me your store or idea and I’ll make a free AI UI design of your homepage first.",
+    pill: "Shopify · WordPress · Wix · GHL Automation",
+    headline: "Stores that {convert,} automation that follows up while you sleep.",
+    sub: "I’m Sifat. Traffic but no sales? I build and fix Shopify, WordPress and Wix stores, then add GHL automation for cart recovery, reviews and lead follow-up. Send me your store or idea and I’ll make a free AI UI design of your homepage first.",
     btn1: "Get my free AI UI design",
     btn2: "See my work",
-    points: ["Free AI UI design before you pay", "Fixed prices from $149", "SEO and graphics in Dropshipping packages"],
+    points: ["Free AI UI design before you pay", "Fixed prices from $79", "SEO and graphics in Dropshipping packages"],
     showcase: 0               // hero te kon work (0 = prothom) dekhabe
   },
 
@@ -136,30 +162,36 @@ const SITE = {
 
   skills: {
     title: "Tools I use every day",
-    text: "The stack behind fast, high-converting Shopify stores.",
+    text: "The stack behind fast stores and automation that sells.",
     items: [
       { name: "Shopify", slug: "shopify", color: "7AB55C" },
-      { name: "Coding", slug: "codecrafters", color: "7AB55C" },
+      { name: "WordPress", slug: "wordpress", color: "21759B" },
       { name: "Figma", slug: "figma", color: "F24E1E" },
       { name: "JavaScript", slug: "javascript", color: "F7DF1E" },
-      { name: "Github", slug: "github", color: "E34F26" },
+      { name: "WooCommerce", slug: "woocommerce", color: "96588A" },
       { name: "Seo", slug: "searxng", color: "1572B6" },
       { name: "Google Analytics", slug: "googleanalytics", color: "E37400" },
-      { name: "MCP", slug: "modelcontextprotocol", color: "246FDB" },
+      { name: "Wix", slug: "wix", color: "FFFFFF" },
       { name: "Search Console", slug: "googlesearchconsole", color: "458CF5" },
-      { name: "Shopify Plus", slug: "gotomeeting", color: "000000" },
+      { name: "GoHighLevel", slug: "gohighlevel", color: "7AB55C" },
       { name: "CRO", slug: "crowdsource", color: "31A8FF" },
-      { name: "AI UI/UX Design ", slug: "gimp", color: "9999FF" }
+      { name: "AI UI/UX Design", slug: "figma", color: "F24E1E" }
     ]
   },
 
   services: {
     title: "Everything your store needs to sell",
-    text: "Most stores lose sales to slow pages, weak product visuals, and nobody finding them on Google. I fix all three.",
+    text: "Most stores lose sales to slow pages, weak product pages, no Google traffic and no follow-up after the click. I fix the store and the system behind it.",
     items: [
       { tab: "Store design & build", icon: "layout-template", title: "Shopify store design and build",
         text: "A fast, mobile-first store where every page leads to one action: add to cart.",
         points: ["Free AI UI design for your homepage first", "Product pages built to convert", "Theme sections you can edit without code", "Cart, checkout and app setup", "Migration from other platforms without lost pages"] },
+      { tab: "WordPress & Wix", icon: "globe", title: "WordPress, WooCommerce & Wix stores",
+        text: "A clean, fast website or store on the platform that fits your business — or a safe migration to Shopify without losing pages.",
+        points: ["WooCommerce store setup and product pages", "Wix store design and checkout setup", "WordPress speed, SEO structure and security basics", "Migration WordPress / Wix to Shopify with redirects", "Landing pages built for one clear action"] },
+      { tab: "GHL Automation", icon: "workflow", title: "GHL automation that follows up for you", tag: "GoHighLevel",
+        text: "Buyers abandon carts and leads go cold. Automation brings them back while you sleep — no manual chasing.",
+        points: ["Abandoned-cart recovery by email and SMS", "Review request flows after purchase", "Lead follow-up and CRM pipeline in GoHighLevel", "Appointment booking and reminders", "Post-purchase upsell and win-back flows"] },
       { tab: "Basic SEO", icon: "search", title: "Basic SEO", tag: "In Dropshipping packages",
         text: "Your store launches ready to be found on Google.",
         points: ["Page titles, meta descriptions and headings", "Image alt text and clean URLs", "Redirects, sitemap and Search Console setup", "Speed and Core Web Vitals tuning"] },
@@ -238,8 +270,8 @@ plans: [
 
 
     customTitle: "Need something custom?",
-    customText: "Different page count,more products or extra features? Send me a message with what you need and I will quote it.",
-    note: "Prices in USD. SEO and graphics are included in Dropshipping packages only."
+    customText: "WordPress, Wix, GHL automation or a custom build? Send me a message with what you need and I will quote it.",
+    note: "Prices in USD. SEO and graphics are included in Dropshipping packages only. WordPress, Wix and GHL automation are quoted per project."
   },
 
   education: {
@@ -247,9 +279,9 @@ plans: [
     text: "The technical foundation behind my work.",
     items: [
       { icon: "graduation-cap", degree: "Diploma in Computer Science and Technology", school: "Brahmanbaria Polytechnic Institute", year: "2024",
-        points: ["Major in Computer Technology", "CGPA 3.27"] },
+        points: ["Major in Computer Technology"] },
       { icon: "book-open", degree: "Secondary School Certificate (SSC)", school: "Panchgoan High School",
-        points: ["Science background", "GPA 4.28"] },
+        points: ["Science background"] },
       { icon: "award", degree: "President’s Scout Award", school: "Bangladesh Scouts", year: "Oct 2020",
         points: ["Awarded by Bangladesh Scouts"] },
       { icon: "shopping-bag", degree: "Shopify Partner", school: "Shopify Academy", year: "Oct 2021",
@@ -266,7 +298,7 @@ plans: [
       "img": "assets/works/aureve-img.webp",
       "problem": "Product page didn't explain the subscription benefits clearly.",
       "fix": "Rebuilt the product page around one clear, friction-free subscribe & save offer.",
-      "result": "Load time dropped from 5s to 1.6s",
+      "result": "Faster, clearer product page",
       "tags": ["Shopify", "Store build"]
     },
     {
@@ -276,7 +308,7 @@ plans: [
       "img": "assets/works/Krush-Effect.webp",
       "problem": "High bounce rates due to cluttered layout and unclear value proposition.",
       "fix": "Streamlined visual hierarchy and highlighted key trust badges above the fold.",
-      "result": "+24% conversion rate",
+      "result": "Clearer value, trust above the fold",
       "tags": ["Shopify", "Store build"]
     },
     {
@@ -286,7 +318,7 @@ plans: [
       "img": "assets/works/yumure-beauty.webp",
       "problem": "Mobile checkout abandonment was high due to multi-step friction.",
       "fix": "Implemented a streamlined one-page checkout flow with express payment options.",
-      "result": "+45% mobile checkouts",
+      "result": "Simpler mobile checkout",
       "tags": ["Shopify", "Store build"]
     },
     {
@@ -296,7 +328,7 @@ plans: [
       "img": "assets/works/Rosavia.webp",
       "problem": "Ingredients and clinical benefits were buried too deep on the page.",
       "fix": "Designed custom iconography and structured ingredient breakdown sections.",
-      "result": "+31% average order value",
+      "result": "Benefits explained up front",
       "tags": ["Shopify", "Store build"]
     },
     {
@@ -306,17 +338,17 @@ plans: [
       "img": "assets/works/Martha.webp",
       "problem": "Visitors left the homepage without choosing a product.",
       "fix": "Introduced a quiz-led homepage that guides shoppers to the right product instantly.",
-      "result": "2x add-to-cart rate",
+      "result": "Quiz-led product discovery",
       "tags": ["Shopify", "Basic SEO", "CRO"]
     },
     {
-      "title": "Chim chamkw",
+      "title": "Chim Cham",
       "type": "Fashion Brand",
       "url": "https://chimchamkw.com/",
       "img": "assets/works/CHIM.CHAM.webp",
       "problem": "Collection pages lacked robust filtering, making discovery difficult.",
       "fix": "Added intuitive tag and size filters with instant AJAX loading.",
-      "result": "+28% category engagement",
+      "result": "Faster product filtering",
       "tags": ["Shopify", "CRO"]
     },
     {
@@ -326,7 +358,7 @@ plans: [
       "img": "assets/works/Bloomin.webp",
       "problem": "Slow page load times and lack of basic SEO structure.",
       "fix": "Cleaned up product grid code, compressed assets, and built SEO metadata from day one.",
-      "result": "+38% subscription sales",
+      "result": "SEO-ready, lighter store",
       "tags": ["Shopify", "Basic SEO", "CRO"]
     },
     {
@@ -336,7 +368,7 @@ plans: [
       "img": "assets/works/CHRISTMAS.webp",
       "problem": "Seasonal traffic spike caused site lag and poorly optimized landing layouts.",
       "fix": "Created a lightweight seasonal theme template optimized for festive holiday traffic.",
-      "result": "+50% seasonal throughput",
+      "result": "Lightweight seasonal template",
       "tags": ["Shopify", "Basic SEO", "CRO"]
     },
     {
@@ -346,7 +378,7 @@ plans: [
       "img": "assets/works/Pretox+.webp",
       "problem": "Unclear bundles and missing social proof on key landing pages.",
       "fix": "Added dynamic bundle builders and verified buyer reviews near the add-to-cart button.",
-      "result": "+34% bundle conversion",
+      "result": "Clear bundles + social proof",
       "tags": ["Shopify", "Basic SEO", "CRO"]
     },
     {
@@ -356,7 +388,7 @@ plans: [
       "img": "assets/works/Xclusive.webp",
       "problem": "High return rates due to inaccurate sizing charts and poor image zooms.",
       "fix": "Integrated interactive size guides and high-definition zoom previews.",
-      "result": "-15% return rate",
+      "result": "Better sizing guidance",
       "tags": ["Shopify", "Basic SEO", "CRO"]
     },
     {
@@ -376,17 +408,17 @@ plans: [
       "img": "assets/works/VitalB.webp",
       "problem": "Brand storytelling lacked visual depth, failing to convey organic quality.",
       "fix": "Crafted a bespoke custom design layout focusing on rich imagery and brand heritage.",
-      "result": "+42% time on site",
+      "result": "Stronger brand storytelling",
       "tags": ["Shopify Plus", "Design", "Development"]
     },
     {
-      "title": "wagan",
+      "title": "Wagan",
       "type": "Store build",
       "url": "https://wagan.com/",
       "img": "assets/works/Wagan.webp",
       "problem": "Legacy layout struggled with a vast catalog of technical products.",
       "fix": "Implemented an advanced mega-menu navigation and faceted search system.",
-      "result": "+26% search conversion rate",
+      "result": "Mega-menu + faceted search",
       "tags": ["Shopify", "Redesign"]
     },
     {
@@ -400,23 +432,23 @@ plans: [
       "tags": ["Shopify", "Redesign"]
     },
     {
-      "title": "zayridh",
+      "title": "Zayridh",
       "type": "Fashion Brand",
       "url": "https://zayridh.com/",
       "img": "assets/works/Zayridh.webp",
       "problem": "Low conversion rates from social media traffic campaigns.",
       "fix": "Optimized mobile landing pages with urgent trust elements and cleaner checkout funnels.",
-      "result": "+35% ROI on social traffic",
+      "result": "Mobile landing pages that convert",
       "tags": ["Shopify", "CRO"]
     }
   ],
 
   /* REVIEWS: client er round photo "photo" e dao. Khali thakle initials. stars 1-5 */
   reviews: [
-    { quote: " the new design was clear and easy to use, and our orders went up.", name: "Aisha ", role: "Founder, Rosavia", photo: "https://i.pinimg.com/1200x/01/c4/40/01c4403ed3de24d87707d0bfd95563d5.jpg", stars: 5 },
-    { quote: " the product videos made our pages feel like a real brand.", name: "Giulia ", role: "Marketing lead, Xclusive Gear Clothing", photo: "https://i.pinimg.com/736x/45/fb/f1/45fbf1167b0a2c7642b58b46ed96befb.jpg", stars: 5 },
-    { quote: " I liked seeing the design first before deciding anything.", name: "Louis", role: "Owner, wagan", photo: "https://i.pinimg.com/1200x/ce/13/aa/ce13aa0c37dfeda61f4294dc0f93307e.jpg", stars: 5 }
-    ,{ quote: " 5/5 stars! Sifat delivered a fast, clean, and professional website for us, paired with SEO strategies that actually work. Great communication, fair pricing, and a smooth process from start to finish. We couldn't be happier with the results.", name: "Omar", role: "Owner, Aureve Skin Care", photo: "https://i.pinimg.com/736x/49/3e/9c/493e9c342a72eadf5cc1f65d9cb981cf.jpg", stars: 5 }
+    { quote: " the new design was clear and easy to use, and our orders went up.", name: "Aisha ", role: "Founder, Rosavia", photo: "", stars: 5 },
+    { quote: " the product videos made our pages feel like a real brand.", name: "Giulia ", role: "Marketing lead, Xclusive Gear Clothing", photo: "", stars: 5 },
+    { quote: " I liked seeing the design first before deciding anything.", name: "Louis", role: "Owner, Wagan", photo: "", stars: 5 }
+    ,{ quote: " 5/5 stars! Sifat delivered a fast, clean, and professional website for us, paired with SEO strategies that actually work. Great communication, fair pricing, and a smooth process from start to finish. We couldn't be happier with the results.", name: "Omar", role: "Owner, Aureve Skin Care", photo: "", stars: 5 }
   ],
 
   process: [
@@ -428,21 +460,24 @@ plans: [
 },
     { icon: "pen-tool", title: "Free AI UI design", text: "Send your store link or idea. I design a new homepage built to convert." },
     { icon: "message-square-text", title: "Review and approve", text: "Tell me what to change. No pressure." },
-    { icon: "rocket", title: "Build and launch", text: "Built on Shopify and mobile-first. Dropshipping packages also get basic SEO and graphics." }
+    { icon: "rocket", title: "Build and launch", text: "Built mobile-first on Shopify, WordPress or Wix, with automation connected. Dropshipping packages also get basic SEO and graphics." }
   ],
 
   faq: [
     { q: "What is the free AI UI design?", a: "A custom homepage design, made with AI and polished by me, based on your brand and offer. It is the only free part. You review it before any paid work starts." },
     { q: "Do you do SEO?", a: "Basic SEO comes with the Dropshipping packages: titles, meta descriptions, headings, alt text, redirects, sitemap and Search Console. It is not part of the development-only plan. Message me if you want it added, or for an ongoing SEO campaign." },
     { q: "How do the graphics work?", a: "Graphics are included in the Dropshipping packages. We agree on your brand look first, then I create the product graphics and deliver files sized to load fast." },
-    { q: "How is pricing decided?", a: "Fixed prices, listed in the Pricing section. Development only is $149. Dropshipping packages start at $249 for 1 product and go up with the number of products. For anything custom, message me and I will quote it." },
-    { q: "Do you only work with Shopify?", a: "Yes. Your store, SEO setup and product visuals all fit together." },
+    { q: "How is pricing decided?", a: "Fixed prices, listed in the Pricing section. Store development starts at $79. Dropshipping packages start at $129 for 1 product, $199 for 3 products and $269 for 5 products. WordPress, Wix and GHL automation are quoted per project." },
+    { q: "Do you only work with Shopify?", a: "No. I work with Shopify, WordPress / WooCommerce and Wix, plus GoHighLevel (GHL) automation for cart recovery, reviews and lead follow-up." },
+    { q: "What does GHL automation include?", a: "Abandoned-cart recovery, review requests, email/SMS follow-up, CRM pipeline, appointment booking and post-purchase flows — set up around your store so leads do not leak after the click." },
+    { q: "Can you migrate my store?", a: "Yes. I migrate WordPress and Wix stores to Shopify (or the other way) with page structure and 301 redirects planned first, so you do not lose pages or traffic." },
+    { q: "How long does a project take?", a: "It depends on the package and how ready your products and branding are. Message me with your store link and I will give you a clear timeline before we start." },
     { q: "Will I lose pages or traffic if I redesign?", a: "No. I plan page structure and redirects first so what already works keeps working." }
   ],
 
   contact: {
     title: "Get your free AI UI design",
-    text: "Tell me about your store and I’ll reply with a plan. Your store link is optional. Hiring? I’m open to full-time and contract roles.",
+    text: "Tell me about your store and I’ll reply with a plan. Your store link is optional.",
     reply: "I reply within 24 hours."
   }
 };
@@ -477,13 +512,13 @@ var P=S.pricing,wl=function(t){return S.whatsapp?'https://wa.me/'+S.whatsapp+'?t
 $('pricing').innerHTML=hd('Pricing',P.title,P.text)+'<div class="pg">'+P.plans.map(function(p){return '<div class="glass pc'+(p.popular?' pop':'')+'">'+(p.popular?'<span class="pb">'+p.popular+'</span>':'')+'<div class="pn">'+p.name+'</div><div class="pp"><sup>$</sup>'+p.price+'<small>'+p.sub+'</small></div><p class="pd">'+p.desc+'</p><ul class="pts">'+p.points.map(function(x){return '<li>'+ic('check')+x+'</li>'}).join('')+(p.no||[]).map(function(x){return '<li class="no">'+ic('x')+x+' not included</li>'}).join('')+'</ul><a class="btn'+(p.popular?'':' o')+'" href="'+wl('Hi Sifat, I am interested in the '+p.name+' plan ($'+p.price+').')+'" target="_blank" rel="noopener">'+(p.popular?cta('Choose this plan'):'Choose this plan')+'</a></div>'}).join('')+'</div><div class="glass pcu"><div><b>'+P.customTitle+'</b><p>'+P.customText+'</p></div><a class="btn" href="'+wl('Hi Sifat, I need a custom Shopify project.')+'" target="_blank" rel="noopener">'+cta('Message me')+'</a></div><p class="pnote">'+P.note+'</p></div>';
 var E=S.education;$('education').innerHTML=hd('Education',E.title,E.text)+'<div class="eg">'+E.items.map(function(e){return '<div class="glass ed"><span class="ic">'+ic(e.icon)+'</span><div>'+(e.year?'<span class="yr">'+e.year+'</span>':'')+'<h3>'+e.degree+'</h3><div class="sc">'+e.school+'</div><ul class="pts">'+e.points.map(function(x){return '<li>'+ic('check')+x+'</li>'}).join('')+'</ul></div></div>'}).join('')+'</div></div>';
 var ty=['All'];S.works.forEach(function(w){if(ty.indexOf(w.type)<0)ty.push(w.type)});
-$('work').innerHTML=hd('Work','Stores I have <span class="gt">built</span>','Each preview scrolls slowly on its own. Every card shows the problem, the fix and the result.')+'<div class="flt">'+ty.map(function(t,i){return '<button class="'+(i?'':'on')+'">'+t+'</button>'}).join('')+'</div><div class="wg">'+S.works.map(function(w){return '<div class="glass work" data-t="'+w.type+'"><div class="frame fw"><span class="rb">'+w.result+'</span><div class="bar"><i></i><i></i><i></i></div><div class="shot" data-img="'+qa(w.img)+'"></div></div><h3>'+w.title+'</h3><div class="pf"><div><b>Problem</b>'+w.problem+'</div><div><b>Fix</b>'+w.fix+'</div></div><div class="tg">'+w.tags.map(function(t){return '<span>'+t+'</span>'}).join('')+'<a href="'+w.url+'" target="_blank" rel="noopener">View live '+ic('arrow-up-right')+'</a></div></div>'}).join('')+'</div></div>';
+$('work').innerHTML=hd('Work','Stores I have <span class="gt">built</span>','Each preview scrolls slowly on its own. Every card shows the problem and the fix.')+'<div class="flt">'+ty.map(function(t,i){return '<button class="'+(i?'':'on')+'">'+t+'</button>'}).join('')+'</div><div class="wg">'+S.works.map(function(w){return '<div class="glass work" data-t="'+w.type+'"><div class="frame fw"><span class="rb">'+w.result+'</span><div class="bar"><i></i><i></i><i></i></div><div class="shot" data-img="'+qa(w.img)+'"></div></div><h3>'+w.title+'</h3><div class="pf"><div><b>Problem</b>'+w.problem+'</div><div><b>Fix</b>'+w.fix+'</div></div><div class="tg">'+w.tags.map(function(t){return '<span>'+t+'</span>'}).join('')+'<a href="'+w.url+'" target="_blank" rel="noopener">View live '+ic('arrow-up-right')+'</a></div></div>'}).join('')+'</div></div>';
 if(S.reviews.length)$('reviews').innerHTML=hd('Reviews','What clients <span class="gt">say</span>','')+'<div class="rv">'+S.reviews.map(function(r){return '<div class="glass"><div class="stars" aria-label="'+r.stars+' stars">'+'★'.repeat(r.stars)+'</div><p>“'+r.quote+'”</p><div class="who">'+av(r.photo,r.name)+'<div><b>'+r.name+'</b><small>'+r.role+'</small></div></div></div>'}).join('')+'</div></div>';else $('reviews').remove();
 $('process').innerHTML=hd('Process','How it <span class="gt">works</span>','')+'<div class="pr">'+S.process.map(function(p,i){return '<div class="glass step"><span class="n">'+(i+1)+'</span><span class="ic">'+ic(p.icon)+'</span><h3>'+p.title+'</h3><p>'+p.text+'</p></div>'}).join('')+'</div></div>';
 $('faq').innerHTML=hd('FAQ','Questions','')+'<div class="faq">'+S.faq.map(function(f,i){return '<details class="glass"'+(i?'':' open')+'><summary>'+f.q+'</summary><p>'+f.a+'</p></details>'}).join('')+'</div></div>';
 var C=S.contact,wa=S.whatsapp?'<a class="row" href="https://wa.me/'+S.whatsapp+'" target="_blank" rel="noopener">'+ic('message-circle')+'WhatsApp</a>':'';
-$('contact').innerHTML='<div class="ct"><div class="cl"><div class="id">'+av(S.photo,S.name)+'<div><b>'+S.name+'</b><small>'+S.role+'</small><span class="on2">'+S.availability+'</span></div></div><h2>'+C.title+'</h2><p>'+C.text+'</p>'+wa+'<a class="row" href="mailto:'+S.email+'">'+ic('mail')+S.email+'</a><a class="row" href="'+S.linkedin+'" target="_blank" rel="noopener">'+ic('linkedin')+'LinkedIn</a></div><div class="cr"><form id="f"><label class="f">Name<input name="n" required autocomplete="name"></label><label class="f">Email<input name="e" type="email" required autocomplete="email"></label><label class="f full">Store link (optional)<input name="u" placeholder="yourstore.com"></label><label class="f full">What do you need?<textarea name="m" placeholder="Which plan, your store idea, or a custom request..."></textarea></label><div class="full"><button class="btn" type="submit">'+cta(S.hero.btn1)+'</button></div><p class="note">'+C.reply+' This opens your email app with the message ready to send.</p></form></div></div>';
-$('foot').textContent='© 2026 '+S.name+'. '+S.role+'.';
+$('contact').innerHTML='<div class="ct"><div class="cl"><div class="id">'+av(S.photo,S.name)+'<div><b>'+S.name+'</b><small>'+S.role+'</small><span class="on2">'+S.availability+'</span></div></div><h2>'+C.title+'</h2><p>'+C.text+'</p>'+wa+'<a class="row" href="mailto:'+S.email+'">'+ic('mail')+S.email+'</a><a class="row" href="'+S.instagram+'" target="_blank" rel="noopener">'+ic('instagram')+'@sifatsgram on Instagram</a><a class="row" href="'+S.linkedin+'" target="_blank" rel="noopener">'+ic('linkedin')+'LinkedIn</a></div><div class="cr"><form id="f"><label class="f">Name<input name="n" required autocomplete="name"></label><label class="f">Email<input name="e" type="email" required autocomplete="email"></label><label class="f full">Store link (optional)<input name="u" placeholder="yourstore.com"></label><label class="f full">What do you need?<textarea name="m" placeholder="Which plan, your store idea, or a custom request..."></textarea></label><div class="full"><button class="btn" type="submit">'+cta(S.hero.btn1)+'</button></div><p class="note">'+C.reply+' This opens your email app with the message ready to send.</p></form></div></div>';
+$('foot').innerHTML='© 2026 '+S.name+'. '+S.role+'. <a href="'+S.instagram+'" target="_blank" rel="noopener" style="color:var(--g1);font-weight:600">@sifatsgram</a>';
 try{lucide.createIcons()}catch(e){}
 document.querySelectorAll('.tab').forEach(function(b,i,a){b.onclick=function(){a.forEach(function(x,j){x.classList.toggle('on',i==j);document.querySelectorAll('.pane')[j].classList.toggle('on',i==j)})}});
 document.querySelectorAll('.flt button').forEach(function(b,i,a){b.onclick=function(){a.forEach(function(x){x.classList.toggle('on',x==b)});document.querySelectorAll('.work').forEach(function(w){w.classList.toggle('hid',i&&w.dataset.t!=b.textContent)})}});
