@@ -64,6 +64,7 @@ section{padding:72px 0}.hd{text-align:center;max-width:640px;margin:0 auto 36px}
 .pp{font:700 46px/1 'Outfit';letter-spacing:-1.5px}.pp sup{font-size:22px;vertical-align:top;margin-right:2px;position:relative;top:6px}.pp small{font:500 13px 'Poppins';color:var(--mut);letter-spacing:0;margin-left:6px}
 .pc .pts{flex:1;margin:4px 0 6px}.pc .pts li{font-size:13.5px}.pts li.no{color:var(--mut)}.pts li.no .lucide{color:#b9c4be}
 .pc .btn{justify-content:space-between;width:100%}.pc .btn.o{justify-content:center}
+.ag{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:34px}.ac{display:flex;flex-direction:column;gap:12px;padding:26px 22px 24px}.ac .ic{flex:none}.ac h3{font-size:19px}.ap{font:700 34px/1 'Outfit';letter-spacing:-1px}.ap small{font:500 13px 'Poppins';color:var(--mut);letter-spacing:0;margin-left:6px}.ap .from{display:block;font:600 12px 'Poppins';color:var(--g3);letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}.ac .pts{flex:1}.ac .pts li{font-size:13.5px}.ac .btn{justify-content:center;width:100%}.addh{text-align:center;margin:38px 0 4px}.addh h3{font-size:26px}.addh p{color:var(--mut);font-size:14px;margin-top:6px}
 .pcu{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-top:22px;padding:22px 26px}.pcu b{font:600 18px 'Outfit';display:block}.pcu p{color:var(--mut);font-size:14px}.pnote{text-align:center;font-size:12.5px;color:var(--mut);margin-top:14px}
 /* education */
 .eg{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.ed{display:flex;gap:16px;align-items:flex-start}.ed .ic{flex:none}
@@ -151,15 +152,15 @@ const SITE = {
     sub: "I’m Sifat. Traffic but no sales? I build and fix Shopify, WordPress and Wix stores, then add GHL automation for cart recovery, reviews and lead follow-up. Send me your store link and I’ll audit it free — you get the problem list and a clear plan before you pay anything.",
     btn1: "Get my free store audit",
     btn2: "See my work",
-    points: ["Free store audit before you pay", "Fixed prices from $79", "SEO and graphics in Dropshipping packages"],
+    points: ["Free store audit before you pay", "Fixed prices from $79", "SEO and graphics from Starter up"],
     showcase: 0               // hero te kon work (0 = prothom) dekhabe
   },
 
   /* Trust strip: real number thakle boshao (e.g. "50+" / "Stores built") */
   stats: [
     { icon: "search-check", title: "Free store audit", text: "Problem list + plan first" },
-    { icon: "trending-up", title: "SEO", text: "In Dropshipping packages" },
-    { icon: "image", title: "Product graphics", text: "In Dropshipping packages" },
+    { icon: "trending-up", title: "SEO", text: "Included from Starter up" },
+    { icon: "image", title: "Product graphics", text: "Included from Starter up" },
     { icon: "gauge", title: "CRO focused", text: "Every page leads to cart" }
   ],
 
@@ -198,10 +199,10 @@ const SITE = {
       { tab: "Figma UI/UX", icon: "figma", title: "Figma UI/UX design for apps & websites", tag: "Design first",
         text: "Design first, development second. Our team has designed 100+ app and website interfaces in Figma — beauty, wellness, marketplace, booking, fintech and e-commerce.",
         points: ["Mobile app UI/UX design in Figma", "Website and landing page UI design", "Design-first process: audit, design, revise, then build", "Clickable prototypes you can test before development", "Design systems that developers can build from"] },
-      { tab: "SEO", icon: "scan-search", title: "SEO", tag: "In Dropshipping packages",
+      { tab: "SEO", icon: "scan-search", title: "SEO", tag: "Included from Starter up",
         text: "Your store launches ready to be found on Google.",
         points: ["Page titles, meta descriptions and headings", "Image alt text and clean URLs", "Redirects, sitemap and Search Console setup", "Speed and Core Web Vitals tuning"] },
-      { tab: "Graphics", icon: "palette", title: "Branded product graphics", tag: "In Dropshipping packages",
+      { tab: "Graphics", icon: "palette", title: "Branded product graphics", tag: "Included from Starter up",
         text: "Visuals that look like your brand, not a stock catalogue.",
         points: ["Product images on clean and lifestyle backgrounds", "Banners and visuals for your store pages", "One consistent look across the catalogue", "Files sized to load fast on Shopify"] }
     ]
@@ -209,77 +210,130 @@ const SITE = {
 
   pricing: {
     title: "Simple, fixed pricing",
-    text: "Pick a plan. Every project starts with a free store audit and a clear plan.",
-plans: [
-  {
-    name: "Store development",
-    price: "79",
-    sub: "Build only • Assets ready",
-    desc: "You bring your products and branding. I build the storefront.",
-    points: [
-      "4 core pages",
-      "Custom UI layout & wireframe",
-      "Theme setup and customization",
-      "Mobile-first responsive layout",
-      "Cart and checkout setup",
-      "1 revision round"
+    text: "One set of packages for Shopify, WordPress / WooCommerce and Wix — pick by how much you want built, not by platform. Every project starts with a free store audit and a clear plan.",
+    plans: [
+      {
+        name: "Store Development",
+        price: "79",
+        sub: "Build only • Assets ready",
+        desc: "You bring your products, content and branding. I build the storefront on Shopify, WordPress or Wix.",
+        points: [
+          "Shopify, WordPress / WooCommerce or Wix build",
+          "4 core pages",
+          "Theme / template setup and customization",
+          "Mobile-first responsive layout",
+          "Cart and checkout setup (or contact / booking for services)",
+          "SEO-ready page structure",
+          "Automation-ready: forms and tracking connected",
+          "1 revision round"
+        ],
+        no: ["SEO setup", "Product graphics"]
+      },
+      {
+        name: "Starter",
+        price: "129",
+        sub: "1 hero product • Fast launch",
+        desc: "A clean single-product or single-service store built to validate and sell fast.",
+        points: [
+          "Shopify, WordPress / WooCommerce or Wix",
+          "1 hero product or service, uploaded & configured",
+          "5 conversion-focused pages",
+          "Custom product promo graphics",
+          "On-page SEO setup",
+          "Custom UI layout & wireframe",
+          "Mobile-first, cart and checkout setup",
+          "Email capture + automation-ready setup",
+          "2 revision rounds"
+        ]
+      },
+      {
+        name: "Growth",
+        price: "199",
+        sub: "3 products • Best value",
+        desc: "Test multiple angles with collections, stronger visuals and follow-up from day one.",
+        popular: "Most popular",
+        points: [
+          "Shopify, WordPress / WooCommerce or Wix",
+          "3 products or services + collection / category setup",
+          "7 conversion-focused pages",
+          "Custom graphics for all 3 products",
+          "On-page SEO & speed check",
+          "Upsell, cross-sell and review sections",
+          "1 GHL follow-up workflow connected",
+          "Mobile-first, cart and checkout setup",
+          "2 revision rounds"
+        ]
+      },
+      {
+        name: "Pro",
+        price: "269",
+        sub: "5 products • Full launch",
+        desc: "A complete multi-product store with automation included and priority delivery.",
+        points: [
+          "Shopify, WordPress / WooCommerce or Wix",
+          "5 products or services + upsell / bundle setup",
+          "10 conversion-focused pages + 1 landing page",
+          "Custom graphics across all 5 products",
+          "Full on-page SEO & speed optimization",
+          "GHL automation included: cart recovery + review flow",
+          "Mobile-first, cart and checkout setup",
+          "Priority support + 3 revision rounds"
+        ]
+      }
     ],
-    no: []
-  },
-  {
-    name: "Dropshipping starter",
-    price: "129",
-    sub: "1 hero product • Fast launch",
-    desc: "A clean single-product store built to validate and sell fast.",
-    points: [
-      "1 winning product uploaded & configured",
-      "5 conversion-focused pages",
-      "Custom product promo graphics",
-      "On-page SEO",
-      "Custom UI layout & wireframe",
-      "Mobile-first, cart and checkout setup",
-      "2 revision rounds"
-    ]
-  },
-  {
-    name: "Dropshipping growth",
-    price: "199",
-    sub: "3 products • Best value",
-    desc: "Test multiple angles with collections and stronger visuals on day one.",
-    popular: "Most popular",
-    points: [
-      "3 products + collection setup",
-      "7 conversion-focused pages",
-      "Custom graphics for all 3 products",
-      "On-page SEO & speed check",
-      "Custom UI layout & wireframe",
-      "Mobile-first, cart and checkout setup",
-      "2 revision rounds"
-    ]
-  },
-  {
-    name: "Dropshipping pro",
-    price: "269",
-    sub: "5 products • Full launch catalogue",
-    desc: "A complete multi-product store with upsell readiness and priority delivery.",
-    points: [
-      "5 products + upsell/bundle setup",
-      "10 conversion-focused pages",
-      "Custom graphics across all 5 products",
-      "Full on-page SEO & speed optimization",
-      "Custom UI layout & wireframe",
-      "Mobile-first, cart and checkout setup",
-      "Priority support + 3 revision rounds"
-    ]
-  }
-],
-
-
+    addonsTitle: "Add-ons & ongoing services",
+    addonsText: "Add these to any package, or order them on their own for an existing store.",
+    addons: [
+      {
+        icon: "workflow",
+        name: "GHL Automation Setup",
+        price: "149",
+        sub: "one-time setup",
+        desc: "GoHighLevel follow-up that recovers carts and leads while you sleep.",
+        points: [
+          "CRM pipeline + lead capture forms",
+          "Abandoned-cart recovery by email & SMS",
+          "Review request flow after purchase",
+          "Lead follow-up + appointment booking & reminders",
+          "Connected to your Shopify, WordPress or Wix store",
+          "Tested end-to-end before handover"
+        ]
+      },
+      {
+        icon: "figma",
+        name: "UI/UX Design (Figma)",
+        price: "99",
+        sub: "up to 3 screens / pages",
+        desc: "Design first, build second — see and test the experience before development.",
+        points: [
+          "App screens or website pages in Figma",
+          "User flow + wireframe before visuals",
+          "Clickable prototype to test",
+          "Mobile + desktop layouts for web pages",
+          "Editable Figma source file, developer-ready",
+          "2 revision rounds"
+        ]
+      },
+      {
+        icon: "trending-up",
+        name: "Monthly SEO",
+        price: "199",
+        sub: "per month",
+        desc: "Ongoing SEO for stores that want steady Google traffic, not a one-off setup.",
+        points: [
+          "Keyword tracking for your core products / services",
+          "On-page optimization for priority pages each month",
+          "Technical fixes: speed, indexing, Search Console",
+          "Content briefs for pages that can rank",
+          "Competitor check + clear monthly report",
+          "No lock-in — pause or cancel anytime"
+        ]
+      }
+    ],
     customTitle: "Need something custom?",
-    customText: "WordPress, Wix, GHL automation or a custom build? Send me a message with what you need and I will quote it.",
-    note: "Prices in USD. SEO and graphics are included in Dropshipping packages only. WordPress, Wix and GHL automation are quoted per project."
+    customText: "Bigger catalogue, migration, custom features or a full automation system? Send me a message with what you need and I will quote it after a free audit.",
+    note: "Prices in USD. Store packages are the same on Shopify, WordPress / WooCommerce and Wix. Add-on prices are starting prices — final quote depends on scope and is confirmed after your free audit. GoHighLevel subscription and SMS/email usage are billed to your own account."
   },
-
   education: {
     title: "Education",
     text: "The technical foundation behind my work.",
@@ -589,15 +643,15 @@ plans: [
   faq: [
     { q: "What is the free store audit?", a: "Send me your store or website link and I review it free: speed, product pages, SEO basics, trust signals and follow-up gaps. You get a clear problem list and a fix plan before any paid work starts. No design or build work is included free — the audit tells you exactly what is worth fixing first." },
     { q: "Which platforms do you work with?", a: "Shopify, WordPress / WooCommerce and Wix for stores and websites, Figma for UI/UX design, and GoHighLevel (GHL) for automation. I recommend the platform that fits your business, not the other way around." },
-    { q: "How is pricing decided?", a: "Fixed prices, listed in the Pricing section. Store development is $79 (build only). Dropshipping packages are $129 for 1 product, $199 for 3 products and $269 for 5 products. WordPress, Wix, Figma design and GHL automation are quoted per project after I see the scope." },
-    { q: "Do you do SEO?", a: "Yes. SEO comes with the Dropshipping packages: titles, meta descriptions, headings, alt text, redirects, sitemap and Search Console setup. It is not part of the $79 development-only plan. Message me if you want it added, or for ongoing SEO work. I do not guarantee rankings — nobody honest can — but your store launches ready to be found." },
-    { q: "What does GHL automation include?", a: "Abandoned-cart recovery by email and SMS, review request flows, lead follow-up, CRM pipeline, appointment booking and reminders, and post-purchase upsell/win-back flows — set up around your store so leads do not leak after the click." },
-    { q: "Do you design in Figma too?", a: "Yes. Our team has designed 100+ app and website interfaces in Figma. You get a design-first process with clickable prototypes, so you can test the experience before paying for development." },
-    { q: "How do the product graphics work?", a: "Graphics are included in the Dropshipping packages. We agree on your brand look first, then I create the product graphics and deliver files sized to load fast." },
+    { q: "How is pricing decided?", a: "Fixed store packages, listed in the Pricing section — the same prices on Shopify, WordPress / WooCommerce and Wix: Store Development $79 (build only), Starter $129 (1 product), Growth $199 (3 products) and Pro $269 (5 products, GHL automation included). Add-ons start at $149 for GHL automation setup, $99 for Figma UI/UX design and $199/month for ongoing SEO. Final add-on quotes depend on scope and are confirmed after your free audit." },
+    { q: "Do you do SEO?", a: "Yes. SEO setup is included from the Starter package up: titles, meta descriptions, headings, alt text, redirects, sitemap and Search Console setup. It is not part of the $79 development-only plan. Message me if you want it added, or take Monthly SEO from $199/month for ongoing work. I do not guarantee rankings — nobody honest can — but your store launches ready to be found." },
+    { q: "What does GHL automation include?", a: "Setup starts at $149 one-time (included in the Pro package). It covers abandoned-cart recovery by email and SMS, review request flows, lead follow-up, CRM pipeline, appointment booking and reminders, and post-purchase upsell/win-back flows — set up around your store so leads do not leak after the click. Your GoHighLevel subscription and message usage are billed to your own account." },
+    { q: "Do you design in Figma too?", a: "Yes — from $99 for up to 3 screens or pages. Our team has designed 100+ app and website interfaces in Figma. You get a design-first process with clickable prototypes, so you can test the experience before paying for development." },
+    { q: "How do the product graphics work?", a: "Graphics are included from the Starter package up. We agree on your brand look first, then I create the product graphics and deliver files sized to load fast." },
     { q: "Can you migrate my store?", a: "Yes. I migrate WordPress and Wix stores to Shopify (or the other way) with page structure and 301 redirects planned first, so existing pages and search traffic are protected." },
     { q: "Will I lose pages or traffic if I redesign?", a: "The redesign is planned around your current URLs, with redirects mapped before launch, so what already works keeps working." },
     { q: "How long does a project take?", a: "It depends on the package and how ready your products, content and branding are. Message me with your store link or idea and I will give you a clear timeline before we start — no surprises halfway." },
-    { q: "How many revisions do I get?", a: "Each plan lists its revision rounds: 1 round on Store development, 2 on Dropshipping starter and growth, 3 on Dropshipping pro. Extra changes can always be quoted." },
+    { q: "How many revisions do I get?", a: "Each plan lists its revision rounds: 1 round on Store Development, 2 on Starter and Growth, 3 on Pro. Extra changes can always be quoted." },
     { q: "How do we start, and how do I pay?", a: "Message me on WhatsApp, email or Instagram (@sifatsgram) with your store link or idea. I reply with your free audit, the problem list and a clear plan first. Payment details and schedule are agreed in writing before paid work begins." }
   ],
 
@@ -635,7 +689,7 @@ $('stats').innerHTML=S.stats.map(function(s){return '<div class="glass"><span cl
 var K=S.skills;$('skills').innerHTML=hd('Skillset',K.title,K.text)+'<div class="sk">'+K.items.map(function(k){return '<div class="glass"><span class="si"><img src="https://cdn.simpleicons.org/'+k.slug+'/'+k.color+'" alt="" loading="lazy" onerror="this.outerHTML=\'<b>'+k.name[0]+'</b>\'"></span>'+k.name+'</div>'}).join('')+'</div></div>';
 var V=S.services;$('services').innerHTML=hd('Services',V.title,V.text)+'<div class="tabs" role="tablist">'+V.items.map(function(s,i){return '<button class="tab'+(i?'':' on')+'" role="tab">'+ic(s.icon)+s.tab+'</button>'}).join('')+'</div>'+V.items.map(function(s,i){return '<div class="glass pane'+(i?'':' on')+'"><div>'+(s.tag?'<span class="tag">'+s.tag+'</span>':'')+'<h3>'+s.title+'</h3><p>'+s.text+'</p><ul class="pts">'+s.points.map(function(p){return '<li>'+ic('check')+p+'</li>'}).join('')+'</ul></div><div class="vis">'+ic(s.icon)+'</div></div>'}).join('')+'</div>';
 var P=S.pricing,wl=function(t){return S.whatsapp?'https://wa.me/'+S.whatsapp+'?text='+encodeURIComponent(t):'#contact'};
-$('pricing').innerHTML=hd('Pricing',P.title,P.text)+'<div class="pg">'+P.plans.map(function(p){return '<div class="glass pc'+(p.popular?' pop':'')+'">'+(p.popular?'<span class="pb">'+p.popular+'</span>':'')+'<div class="pn">'+p.name+'</div><div class="pp"><sup>$</sup>'+p.price+'<small>'+p.sub+'</small></div><p class="pd">'+p.desc+'</p><ul class="pts">'+p.points.map(function(x){return '<li>'+ic('check')+x+'</li>'}).join('')+(p.no||[]).map(function(x){return '<li class="no">'+ic('x')+x+' not included</li>'}).join('')+'</ul><a class="btn'+(p.popular?'':' o')+'" href="'+wl('Hi Sifat, I am interested in the '+p.name+' plan ($'+p.price+').')+'" target="_blank" rel="noopener">'+(p.popular?cta('Choose this plan'):'Choose this plan')+'</a></div>'}).join('')+'</div><div class="glass pcu"><div><b>'+P.customTitle+'</b><p>'+P.customText+'</p></div><a class="btn" href="'+wl('Hi Sifat, I need a custom Shopify project.')+'" target="_blank" rel="noopener">'+cta('Message me')+'</a></div><p class="pnote">'+P.note+'</p></div>';
+$('pricing').innerHTML=hd('Pricing',P.title,P.text)+'<div class="pg">'+P.plans.map(function(p){return '<div class="glass pc'+(p.popular?' pop':'')+'">'+(p.popular?'<span class="pb">'+p.popular+'</span>':'')+'<div class="pn">'+p.name+'</div><div class="pp"><sup>$</sup>'+p.price+'<small>'+p.sub+'</small></div><p class="pd">'+p.desc+'</p><ul class="pts">'+p.points.map(function(x){return '<li>'+ic('check')+x+'</li>'}).join('')+(p.no||[]).map(function(x){return '<li class="no">'+ic('x')+x+' not included</li>'}).join('')+'</ul><a class="btn'+(p.popular?'':' o')+'" href="'+wl('Hi Sifat, I am interested in the '+p.name+' plan ($'+p.price+').')+'" target="_blank" rel="noopener">'+(p.popular?cta('Choose this plan'):'Choose this plan')+'</a></div>'}).join('')+'</div>'+(P.addons?'<div class="addh"><h3>'+P.addonsTitle+'</h3><p>'+P.addonsText+'</p></div><div class="ag">'+P.addons.map(function(a){return '<div class="glass ac"><span class="ic">'+ic(a.icon)+'</span><h3>'+a.name+'</h3><div class="ap"><span class="from">From</span><sup>$</sup>'+a.price+'<small>'+a.sub+'</small></div><p class="pd">'+a.desc+'</p><ul class="pts">'+a.points.map(function(x){return '<li>'+ic('check')+x+'</li>'}).join('')+'</ul><a class="btn o" href="'+wl('Hi Sifat, I am interested in '+a.name+' (from $'+a.price+').')+'" target="_blank" rel="noopener">Add this</a></div>'}).join('')+'</div>':'')+'<div class="glass pcu"><div><b>'+P.customTitle+'</b><p>'+P.customText+'</p></div><a class="btn" href="'+wl('Hi Sifat, I need a custom project.')+'" target="_blank" rel="noopener">'+cta('Message me')+'</a></div><p class="pnote">'+P.note+'</p></div>';
 var E=S.education;$('education').innerHTML=hd('Education',E.title,E.text)+'<div class="eg">'+E.items.map(function(e){return '<div class="glass ed"><span class="ic">'+ic(e.icon)+'</span><div>'+(e.year?'<span class="yr">'+e.year+'</span>':'')+'<h3>'+e.degree+'</h3><div class="sc">'+e.school+'</div><ul class="pts">'+e.points.map(function(x){return '<li>'+ic('check')+x+'</li>'}).join('')+'</ul></div></div>'}).join('')+'</div></div>';
 var ty=['All'];S.works.forEach(function(w){if(ty.indexOf(w.type)<0)ty.push(w.type)});
 $('work').innerHTML=hd('Work','Sites & stores I have <span class="gt">built</span>','Shopify stores, WordPress and Wix websites. Every card shows the problem, the fix and the live site.')+'<div class="flt">'+ty.map(function(t,i){return '<button class="'+(i?'':'on')+'">'+t+'</button>'}).join('')+'</div><div class="wg">'+S.works.map(function(w){return '<div class="glass work" data-t="'+w.type+'"><div class="frame fw"><span class="rb">'+w.result+'</span><div class="bar"><i></i><i></i><i></i></div><div class="shot" data-img="'+qa(w.img)+'"></div></div><h3>'+w.title+'</h3><div class="pf"><div><b>Problem</b>'+w.problem+'</div><div><b>Fix</b>'+w.fix+'</div></div><div class="tg">'+w.tags.map(function(t){return '<span>'+t+'</span>'}).join('')+'<a href="'+w.url+'" target="_blank" rel="noopener">View live '+ic('arrow-up-right')+'</a></div></div>'}).join('')+'</div></div>';
