@@ -119,11 +119,12 @@ input,textarea{background:#07130f;color:var(--ink)}input:focus,textarea:focus{ba
 .mock{margin-bottom:26px}.facecard{position:absolute;left:-16px;bottom:-24px;display:flex;gap:12px;align-items:center;padding:10px 18px 10px 10px;border-radius:60px;background:#0d2118;border:1px solid rgba(149,191,71,.35);box-shadow:0 22px 40px -18px rgba(0,0,0,.8);z-index:3}.facecard .av{width:54px;height:54px}.facecard b{display:block;font:600 16px 'Outfit';line-height:1.15}.facecard small{color:var(--mut);font-size:12px;display:block}.facecard .on2{margin-top:2px}
 @media(max-width:900px){.facecard{left:6px}}
 img,video{max-width:100%}h1,h2,h3,p,li{overflow-wrap:break-word}
+.tab{display:inline-flex;align-items:center;gap:8px;justify-content:center}.tab .lucide{width:16px;height:16px}
 </style></head><body><div class="glow"></div><div id="demo"></div>
-<header id="hd"><div class="hb"><a class="logo" href="#top" id="logo"></a><nav id="nav"><a href="#skills">Skills</a><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#work">Work</a><a href="#education">Education</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
+<header id="hd"><div class="hb"><a class="logo" href="#top" id="logo"></a><nav id="nav"><a href="#skills">Skills</a><a href="#services">Services</a><a href="#work">Work</a><a href="#pricing">Pricing</a><a href="#education">Education</a><a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
 <div class="hr"><a class="btn" href="#contact" id="hcta"></a><button class="mb" id="mb" aria-label="Menu" aria-expanded="false"><i data-lucide="menu"></i></button></div></div></header>
 <main id="top" class="w"><div class="hero" id="hero"></div><div class="st" id="stats"></div>
-<section id="skills"></section><section id="services"></section><section id="pricing"></section><section id="work"></section><section id="education"></section><section id="reviews"></section><section id="process"></section><section id="faq"></section><section id="contact"></section></main>
+<section id="skills"></section><section id="services"></section><section id="work"></section><section id="pricing"></section><section id="education"></section><section id="reviews"></section><section id="process"></section><section id="faq"></section><section id="contact"></section></main>
 <footer id="foot"></footer><div class="sb"><a class="btn" href="#contact" id="sbc"></a></div>
 <script>/* ============================================================
    CONTENT.JS  -  Ei file-i tomar admin. Shudhu eta edit koro.
@@ -157,8 +158,8 @@ const SITE = {
   /* Trust strip: real number thakle boshao (e.g. "50+" / "Stores built") */
   stats: [
     { icon: "search-check", title: "Free store audit", text: "Problem list + plan first" },
-    { icon: "search-check", title: "SEO", text: "In Dropshipping packages" },
-    { icon: "camera", title: "Product graphics", text: "In Dropshipping packages" },
+    { icon: "trending-up", title: "SEO", text: "In Dropshipping packages" },
+    { icon: "image", title: "Product graphics", text: "In Dropshipping packages" },
     { icon: "gauge", title: "CRO focused", text: "Every page leads to cart" }
   ],
 
@@ -171,13 +172,13 @@ const SITE = {
       { name: "Figma", slug: "figma", color: "F24E1E" },
       { name: "JavaScript", slug: "javascript", color: "F7DF1E" },
       { name: "WooCommerce", slug: "woocommerce", color: "96588A" },
-      { name: "Seo", slug: "searxng", color: "1572B6" },
+      { name: "SEO", slug: "searxng", color: "1572B6" },
       { name: "Google Analytics", slug: "googleanalytics", color: "E37400" },
       { name: "Wix", slug: "wix", color: "FFFFFF" },
       { name: "Search Console", slug: "googlesearchconsole", color: "458CF5" },
       { name: "GoHighLevel", slug: "gohighlevel", color: "7AB55C" },
       { name: "CRO", slug: "crowdsource", color: "31A8FF" },
-      { name: "AI UI/UX Design", slug: "figma", color: "F24E1E" }
+      { name: "UI/UX Design", slug: "figma", color: "F24E1E" }
     ]
   },
 
@@ -185,22 +186,22 @@ const SITE = {
     title: "Everything your store needs to sell",
     text: "Most stores lose sales to slow pages, weak product pages, no Google traffic and no follow-up after the click. I fix the store and the system behind it.",
     items: [
-      { tab: "Store design & build", icon: "layout-template", title: "Shopify store design and build",
+      { tab: "Store design & build", icon: "store", title: "Shopify store design and build",
         text: "A fast, mobile-first store where every page leads to one action: add to cart.",
         points: ["Free store audit and fix plan first", "Product pages built to convert", "Theme sections you can edit without code", "Cart, checkout and app setup", "Migration from other platforms without lost pages"] },
-      { tab: "WordPress & Wix", icon: "globe", title: "WordPress, WooCommerce & Wix stores",
+      { tab: "WordPress & Wix", icon: "app-window", title: "WordPress, WooCommerce & Wix stores",
         text: "A clean, fast website or store on the platform that fits your business — or a safe migration to Shopify without losing pages.",
         points: ["WooCommerce store setup and product pages", "Wix store design and checkout setup", "WordPress speed, SEO structure and security basics", "Migration WordPress / Wix to Shopify with redirects", "Landing pages built for one clear action"] },
       { tab: "GHL Automation", icon: "workflow", title: "GHL automation that follows up for you", tag: "GoHighLevel",
         text: "Buyers abandon carts and leads go cold. Automation brings them back while you sleep — no manual chasing.",
         points: ["Abandoned-cart recovery by email and SMS", "Review request flows after purchase", "Lead follow-up and CRM pipeline in GoHighLevel", "Appointment booking and reminders", "Post-purchase upsell and win-back flows"] },
-      { tab: "Figma UI/UX", icon: "pen-tool", title: "Figma UI/UX design for apps & websites", tag: "Design first",
+      { tab: "Figma UI/UX", icon: "figma", title: "Figma UI/UX design for apps & websites", tag: "Design first",
         text: "Design first, development second. Our team has designed 100+ app and website interfaces in Figma — beauty, wellness, marketplace, booking, fintech and e-commerce.",
         points: ["Mobile app UI/UX design in Figma", "Website and landing page UI design", "Design-first process: audit, design, revise, then build", "Clickable prototypes you can test before development", "Design systems that developers can build from"] },
-      { tab: "SEO", icon: "search", title: "SEO", tag: "In Dropshipping packages",
+      { tab: "SEO", icon: "scan-search", title: "SEO", tag: "In Dropshipping packages",
         text: "Your store launches ready to be found on Google.",
         points: ["Page titles, meta descriptions and headings", "Image alt text and clean URLs", "Redirects, sitemap and Search Console setup", "Speed and Core Web Vitals tuning"] },
-      { tab: "Graphics", icon: "clapperboard", title: "Branded product graphics", tag: "In Dropshipping packages",
+      { tab: "Graphics", icon: "palette", title: "Branded product graphics", tag: "In Dropshipping packages",
         text: "Visuals that look like your brand, not a stock catalogue.",
         points: ["Product images on clean and lifestyle backgrounds", "Banners and visuals for your store pages", "One consistent look across the catalogue", "Files sized to load fast on Shopify"] }
     ]
@@ -450,7 +451,7 @@ plans: [
       "title": "Penta Sports",
       "type": "WordPress",
       "url": "https://pentasports.nl/",
-      "img": "",
+      "img": "assets/work/pentasports.svg",
       "problem": "A Dutch sports-psychology practice needed its method, programmes and pricing explained clearly online.",
       "fix": "WordPress website presenting the approach, step-by-step process, packages, FAQ and blog.",
       "result": "Coaching practice, explained clearly",
@@ -460,7 +461,7 @@ plans: [
       "title": "Athena Floors LLC",
       "type": "WordPress",
       "url": "https://athenafloorsllc.com",
-      "img": "",
+      "img": "assets/work/athena-floors.svg",
       "problem": "A Florida flooring company needed local customers to understand its offer and request estimates.",
       "fix": "WordPress site with services, process, service areas, FAQ and free-estimate contact section.",
       "result": "Local service site with estimate CTA",
@@ -470,7 +471,7 @@ plans: [
       "title": "Meredana",
       "type": "WordPress",
       "url": "https://meredana.com",
-      "img": "",
+      "img": "assets/work/meredana.svg",
       "problem": "An online telehealth and wellness brand needed its programmes presented in a simple, guided flow.",
       "fix": "WordPress site with how-it-works steps, product categories and FAQ sections.",
       "result": "Wellness programmes, guided flow",
@@ -480,7 +481,7 @@ plans: [
       "title": "Tempo Property Management",
       "type": "WordPress",
       "url": "https://www.tempopropertymanagement.com/",
-      "img": "",
+      "img": "assets/work/tempo-property.svg",
       "problem": "A Syracuse property-management company needed owners and tenants to find their portals fast.",
       "fix": "WordPress website with owner and tenant portal entry points and clear service positioning.",
       "result": "Owner + tenant portals up front",
@@ -490,7 +491,7 @@ plans: [
       "title": "Lakeview Pools & Concrete",
       "type": "WordPress",
       "url": "https://lakeviewpoolsandconcrete.ca/",
-      "img": "",
+      "img": "assets/work/lakeview-pools.svg",
       "problem": "A Canadian pool and concrete contractor needed a credible showcase for homeowners.",
       "fix": "WordPress site with expertise sections, recent-work showcase and direct contact details.",
       "result": "Contractor showcase site",
@@ -500,20 +501,80 @@ plans: [
       "title": "RightHost Stays",
       "type": "WordPress",
       "url": "https://righthoststays.com/",
-      "img": "",
+      "img": "assets/work/righthost-stays.svg",
       "problem": "A short-term rental management service needed its offer explained to property owners.",
       "fix": "WordPress landing site with how-it-works steps, testimonials and free-consultation CTA.",
       "result": "Rental management, clear offer",
       "tags": ["WordPress", "Services", "Landing page"]
+    }    ,
+    {
+      "title": "Mifa Transport",
+      "type": "Wix",
+      "url": "https://www.mifatransport.ch/",
+      "img": "assets/work/mifa-transport.svg",
+      "problem": "A Swiss express transport and courier service needed a clear offer for Zurich and all of Switzerland.",
+      "fix": "Wix website with service sections, coverage areas and direct quote contact.",
+      "result": "Courier service, clear quote path",
+      "tags": ["Wix", "Services", "Local business"]
+    },
+    {
+      "title": "Talentality",
+      "type": "Wix",
+      "url": "https://www.talentality.net/",
+      "img": "assets/work/talentality.svg",
+      "problem": "A hospitality recruitment agency needed hotels and restaurants to trust its pre-qualified staff offer.",
+      "fix": "Wix website with request-talent flow, candidate entry points and sector positioning.",
+      "result": "Hospitality talent supplier site",
+      "tags": ["Wix", "Recruitment", "Services"]
+    },
+    {
+      "title": "Kawaii Pals",
+      "type": "Wix",
+      "url": "https://www.kawaiipalsworld.com/",
+      "img": "assets/work/kawaii-pals.svg",
+      "problem": "A handmade kawaii treasures brand needed a playful storefront matching its products.",
+      "fix": "Wix store design with bold brand colour, shop entry points and story sections.",
+      "result": "Playful handmade brand store",
+      "tags": ["Wix", "E-commerce", "Branding"]
+    },
+    {
+      "title": "Above and Beyond MD",
+      "type": "Wix",
+      "url": "https://www.aboveandbeyondmd.com/",
+      "img": "assets/work/above-and-beyond.svg",
+      "problem": "A Maryland in-home care service needed families to understand its care levels and ask for support.",
+      "fix": "Wix website with care services, support request form and clear contact paths.",
+      "result": "In-home care, support form up front",
+      "tags": ["Wix", "Healthcare", "Services"]
+    },
+    {
+      "title": "Sone's Style — FriqeK",
+      "type": "Wix",
+      "url": "https://www.sonesstylefriqek.online/",
+      "img": "assets/work/sones-style.svg",
+      "problem": "A premium refrigerated skincare organizer needed a product story that explains why it matters.",
+      "fix": "Wix product site with feature sections, demo entry point and shop path.",
+      "result": "Product story with shop path",
+      "tags": ["Wix", "Product", "E-commerce"]
+    },
+    {
+      "title": "Too Fresh Air Quality",
+      "type": "Wix",
+      "url": "https://www.toofreshaq.com/",
+      "img": "assets/work/too-fresh-air.svg",
+      "problem": "An Atlanta air duct cleaning service needed local customers to request a free quote fast.",
+      "fix": "Wix website with service sections, trust points and quote-focused contact.",
+      "result": "Local service, quote-focused",
+      "tags": ["Wix", "Local business", "Services"]
     }
   ],
 
   /* REVIEWS: client er round photo "photo" e dao. Khali thakle initials. stars 1-5 */
   reviews: [
-    { quote: " the new design was clear and easy to use, and our orders went up.", name: "Aisha ", role: "Founder, Rosavia", photo: "", stars: 5 },
-    { quote: " the product videos made our pages feel like a real brand.", name: "Giulia ", role: "Marketing lead, Xclusive Gear Clothing", photo: "", stars: 5 },
-    { quote: " I liked seeing the design first before deciding anything.", name: "Louis", role: "Owner, Wagan", photo: "", stars: 5 }
-    ,{ quote: " 5/5 stars! Sifat delivered a fast, clean, and professional website for us, paired with SEO strategies that actually work. Great communication, fair pricing, and a smooth process from start to finish. We couldn't be happier with the results.", name: "Omar", role: "Owner, Aureve Skin Care", photo: "", stars: 5 }
+    { quote: " the new design was clear and easy to use, and our orders went up.", name: "Aisha ", role: "Founder, Rosavia", photo: "https://i.pinimg.com/1200x/01/c4/40/01c4403ed3de24d87707d0bfd95563d5.jpg", stars: 5 },
+    { quote: " the product videos made our pages feel like a real brand.", name: "Giulia ", role: "Marketing lead, Xclusive Gear Clothing", photo: "https://i.pinimg.com/736x/45/fb/f1/45fbf1167b0a2c7642b58b46ed96befb.jpg", stars: 5 },
+    { quote: " I liked seeing the design first before deciding anything.", name: "Louis", role: "Owner, Wagan", photo: "https://i.pinimg.com/1200x/ce/13/aa/ce13aa0c37dfeda61f4294dc0f93307e.jpg", stars: 5 }
+    ,{ quote: " 5/5 stars! Sifat delivered a fast, clean, and professional website for us, paired with SEO strategies that actually work. Great communication, fair pricing, and a smooth process from start to finish. We couldn't be happier with the results.", name: "Omar", role: "Owner, Aureve Skin Care", photo: "https://i.pinimg.com/736x/49/3e/9c/493e9c342a72eadf5cc1f65d9cb981cf.jpg", stars: 5 }
   ],
 
   process: [
@@ -572,12 +633,12 @@ $('hero').innerHTML='<div><span class="pill">'+H.pill+'</span><h1>'+H.headline.r
 (w0?'<div class="mock"><div class="frame"><div class="bar"><i></i><i></i><i></i><span>https://aureveskincare.com/</span></div><div class="shot" data-img="'+qa(w0.img)+'"></div></div><span class="chip c1"><i>'+ic('trending-up')+'</i>Built to lift add-to-cart</span><span class="chip c2"><i>'+ic('zap')+'</i>Fast on mobile</span><div class="facecard">'+av(S.photo,S.name)+'<div><b>'+S.name+'</b><small>Shopify · WordPress · Wix · GHL</small><span class="on2">'+S.availability+'</span></div></div></div>':'');
 $('stats').innerHTML=S.stats.map(function(s){return '<div class="glass"><span class="ic">'+ic(s.icon)+'</span><b>'+s.title+'</b><span>'+s.text+'</span></div>'}).join('');
 var K=S.skills;$('skills').innerHTML=hd('Skillset',K.title,K.text)+'<div class="sk">'+K.items.map(function(k){return '<div class="glass"><span class="si"><img src="https://cdn.simpleicons.org/'+k.slug+'/'+k.color+'" alt="" loading="lazy" onerror="this.outerHTML=\'<b>'+k.name[0]+'</b>\'"></span>'+k.name+'</div>'}).join('')+'</div></div>';
-var V=S.services;$('services').innerHTML=hd('Services',V.title,V.text)+'<div class="tabs" role="tablist">'+V.items.map(function(s,i){return '<button class="tab'+(i?'':' on')+'" role="tab">'+s.tab+'</button>'}).join('')+'</div>'+V.items.map(function(s,i){return '<div class="glass pane'+(i?'':' on')+'"><div>'+(s.tag?'<span class="tag">'+s.tag+'</span>':'')+'<h3>'+s.title+'</h3><p>'+s.text+'</p><ul class="pts">'+s.points.map(function(p){return '<li>'+ic('check')+p+'</li>'}).join('')+'</ul></div><div class="vis">'+ic(s.icon)+'</div></div>'}).join('')+'</div>';
+var V=S.services;$('services').innerHTML=hd('Services',V.title,V.text)+'<div class="tabs" role="tablist">'+V.items.map(function(s,i){return '<button class="tab'+(i?'':' on')+'" role="tab">'+ic(s.icon)+s.tab+'</button>'}).join('')+'</div>'+V.items.map(function(s,i){return '<div class="glass pane'+(i?'':' on')+'"><div>'+(s.tag?'<span class="tag">'+s.tag+'</span>':'')+'<h3>'+s.title+'</h3><p>'+s.text+'</p><ul class="pts">'+s.points.map(function(p){return '<li>'+ic('check')+p+'</li>'}).join('')+'</ul></div><div class="vis">'+ic(s.icon)+'</div></div>'}).join('')+'</div>';
 var P=S.pricing,wl=function(t){return S.whatsapp?'https://wa.me/'+S.whatsapp+'?text='+encodeURIComponent(t):'#contact'};
 $('pricing').innerHTML=hd('Pricing',P.title,P.text)+'<div class="pg">'+P.plans.map(function(p){return '<div class="glass pc'+(p.popular?' pop':'')+'">'+(p.popular?'<span class="pb">'+p.popular+'</span>':'')+'<div class="pn">'+p.name+'</div><div class="pp"><sup>$</sup>'+p.price+'<small>'+p.sub+'</small></div><p class="pd">'+p.desc+'</p><ul class="pts">'+p.points.map(function(x){return '<li>'+ic('check')+x+'</li>'}).join('')+(p.no||[]).map(function(x){return '<li class="no">'+ic('x')+x+' not included</li>'}).join('')+'</ul><a class="btn'+(p.popular?'':' o')+'" href="'+wl('Hi Sifat, I am interested in the '+p.name+' plan ($'+p.price+').')+'" target="_blank" rel="noopener">'+(p.popular?cta('Choose this plan'):'Choose this plan')+'</a></div>'}).join('')+'</div><div class="glass pcu"><div><b>'+P.customTitle+'</b><p>'+P.customText+'</p></div><a class="btn" href="'+wl('Hi Sifat, I need a custom Shopify project.')+'" target="_blank" rel="noopener">'+cta('Message me')+'</a></div><p class="pnote">'+P.note+'</p></div>';
 var E=S.education;$('education').innerHTML=hd('Education',E.title,E.text)+'<div class="eg">'+E.items.map(function(e){return '<div class="glass ed"><span class="ic">'+ic(e.icon)+'</span><div>'+(e.year?'<span class="yr">'+e.year+'</span>':'')+'<h3>'+e.degree+'</h3><div class="sc">'+e.school+'</div><ul class="pts">'+e.points.map(function(x){return '<li>'+ic('check')+x+'</li>'}).join('')+'</ul></div></div>'}).join('')+'</div></div>';
 var ty=['All'];S.works.forEach(function(w){if(ty.indexOf(w.type)<0)ty.push(w.type)});
-$('work').innerHTML=hd('Work','Sites & stores I have <span class="gt">built</span>','Shopify stores and WordPress websites. Every card shows the problem, the fix and the live site.')+'<div class="flt">'+ty.map(function(t,i){return '<button class="'+(i?'':'on')+'">'+t+'</button>'}).join('')+'</div><div class="wg">'+S.works.map(function(w){return '<div class="glass work" data-t="'+w.type+'"><div class="frame fw"><span class="rb">'+w.result+'</span><div class="bar"><i></i><i></i><i></i></div><div class="shot" data-img="'+qa(w.img)+'"></div></div><h3>'+w.title+'</h3><div class="pf"><div><b>Problem</b>'+w.problem+'</div><div><b>Fix</b>'+w.fix+'</div></div><div class="tg">'+w.tags.map(function(t){return '<span>'+t+'</span>'}).join('')+'<a href="'+w.url+'" target="_blank" rel="noopener">View live '+ic('arrow-up-right')+'</a></div></div>'}).join('')+'</div></div>';
+$('work').innerHTML=hd('Work','Sites & stores I have <span class="gt">built</span>','Shopify stores, WordPress and Wix websites. Every card shows the problem, the fix and the live site.')+'<div class="flt">'+ty.map(function(t,i){return '<button class="'+(i?'':'on')+'">'+t+'</button>'}).join('')+'</div><div class="wg">'+S.works.map(function(w){return '<div class="glass work" data-t="'+w.type+'"><div class="frame fw"><span class="rb">'+w.result+'</span><div class="bar"><i></i><i></i><i></i></div><div class="shot" data-img="'+qa(w.img)+'"></div></div><h3>'+w.title+'</h3><div class="pf"><div><b>Problem</b>'+w.problem+'</div><div><b>Fix</b>'+w.fix+'</div></div><div class="tg">'+w.tags.map(function(t){return '<span>'+t+'</span>'}).join('')+'<a href="'+w.url+'" target="_blank" rel="noopener">View live '+ic('arrow-up-right')+'</a></div></div>'}).join('')+'</div></div>';
 if(S.reviews.length)$('reviews').innerHTML=hd('Reviews','What clients <span class="gt">say</span>','')+'<div class="rv">'+S.reviews.map(function(r){return '<div class="glass"><div class="stars" aria-label="'+r.stars+' stars">'+'★'.repeat(r.stars)+'</div><p>“'+r.quote+'”</p><div class="who">'+av(r.photo,r.name)+'<div><b>'+r.name+'</b><small>'+r.role+'</small></div></div></div>'}).join('')+'</div></div>';else $('reviews').remove();
 $('process').innerHTML=hd('Process','How it <span class="gt">works</span>','From pain point to launch — design first, then build, then automation.')+'<div class="pr">'+S.process.map(function(p,i){return '<div class="glass step"><span class="n">'+(i+1)+'</span><span class="ic">'+ic(p.icon)+'</span><h3>'+p.title+'</h3><p>'+p.text+'</p></div>'}).join('')+'</div></div>';
 $('faq').innerHTML=hd('FAQ','Questions','')+'<div class="faq">'+S.faq.map(function(f,i){return '<details class="glass"'+(i?'':' open')+'><summary>'+f.q+'</summary><p>'+f.a+'</p></details>'}).join('')+'</div></div>';
